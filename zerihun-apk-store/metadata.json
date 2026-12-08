@@ -1,0 +1,6 @@
+{
+  "name": "ZERIHUN APK STORE",
+  "description": "Curated Android APK marketplace with verified releases, direct binary distribution, and secure administrator release management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

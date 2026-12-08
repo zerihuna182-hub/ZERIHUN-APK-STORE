@@ -1,0 +1,215 @@
+{
+  "adminPasswordHash": null,
+  "apps": [
+    {
+      "id": "zerihun-vault",
+      "slug": "zerihun-vault",
+      "name": "Zerihun Vault",
+      "packageName": "com.zerihun.vault",
+      "version": "3.4.2",
+      "category": "Security",
+      "summary": "Hardware-backed offline credential & encrypted note vault for Android.",
+      "description": "Zerihun Vault protects sensitive credentials, recovery phrases, and private documents using Argon2id key derivation and AES-256-GCM local encryption. Designed with zero cloud telemetry, biometric unlock support, and instant encrypted backup export.",
+      "developer": "Zerihun Security Labs",
+      "minAndroid": "Android 10+",
+      "featured": true,
+      "releaseNotes": "Added passkey import support, improved Android 15 biometric prompt latency, and tightened clipboard auto-clear timing.",
+      "fileName": "zerihun-vault-v3.4.2.apk",
+      "fileSize": 793,
+      "sha256": "7aa6ba6def8c9cf1a7edc4ffca16ebbebf1727d68b839b2dd987652d65371b69",
+      "apkKey": "zerihun-vault-v3.4.2.apk",
+      "iconUrl": "/src/assets/images/app_icon_vault_1796733243113.jpg",
+      "downloads": 18422,
+      "createdAt": "2026-11-12T09:00:00.000Z",
+      "updatedAt": "2026-11-12T09:00:00.000Z",
+      "developerSlug": "zerihun-security-labs",
+      "versionHistory": [
+        {
+          "version": "3.4.2",
+          "releaseNotes": "Added passkey import support, improved Android 15 biometric prompt latency, and tightened clipboard auto-clear timing.",
+          "fileSize": 793,
+          "updatedAt": "2026-11-12T09:00:00.000Z"
+        }
+      ],
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "screenshotKeys": [
+        "zerihun-vault-preview-1.png",
+        "zerihun-vault-preview-2.png"
+      ],
+      "screenshots": [
+        "/api/apps/zerihun-vault/screenshots/zerihun-vault-preview-1.png",
+        "/api/apps/zerihun-vault/screenshots/zerihun-vault-preview-2.png"
+      ]
+    },
+    {
+      "id": "emerald-audio-pro",
+      "slug": "emerald-audio-pro",
+      "name": "Emerald Audio Pro",
+      "packageName": "com.zerihun.emeraldaudio",
+      "version": "2.8.0",
+      "category": "Media & Audio",
+      "summary": "Lossless FLAC & DSD audiophile player with 32-bit parametric EQ.",
+      "description": "Engineered for high-impedance USB-C DACs and wired reference headphones. Emerald Audio Pro delivers bit-perfect playback, 10-band parametric equalization, gapless album transitions, and an uncluttered dark-mode listening library.",
+      "developer": "Abyssinia Acoustics",
+      "minAndroid": "Android 9.0+",
+      "featured": true,
+      "releaseNotes": "Introduced USB Audio Class 2.0 direct hardware volume control and DSD256 native DoP streaming.",
+      "fileName": "emerald-audio-pro-v2.8.0.apk",
+      "fileSize": 814,
+      "sha256": "e5431c61802f45eeaa9f0e457caae943ba43ad31fa6a7640b04f31330abe058e",
+      "apkKey": "emerald-audio-pro-v2.8.0.apk",
+      "iconUrl": "/src/assets/images/app_icon_media_1796733240398.jpg",
+      "downloads": 14286,
+      "createdAt": "2026-11-20T14:30:00.000Z",
+      "updatedAt": "2026-11-20T14:30:00.000Z",
+      "developerSlug": "abyssinia-acoustics",
+      "versionHistory": [
+        {
+          "version": "2.8.0",
+          "releaseNotes": "Introduced USB Audio Class 2.0 direct hardware volume control and DSD256 native DoP streaming.",
+          "fileSize": 814,
+          "updatedAt": "2026-11-20T14:30:00.000Z"
+        }
+      ],
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "screenshotKeys": [
+        "emerald-audio-pro-preview-1.png",
+        "emerald-audio-pro-preview-2.png"
+      ],
+      "screenshots": [
+        "/api/apps/emerald-audio-pro/screenshots/emerald-audio-pro-preview-1.png",
+        "/api/apps/emerald-audio-pro/screenshots/emerald-audio-pro-preview-2.png"
+      ]
+    },
+    {
+      "id": "compass-field-tools",
+      "slug": "compass-field-tools",
+      "name": "Compass Field Tools",
+      "packageName": "com.zerihun.compass",
+      "version": "1.9.4",
+      "category": "Utilities",
+      "summary": "Precision surveyor toolkit with barometer, inclinometer, and GPS telemetry.",
+      "description": "Built for field engineers, architects, and backcountry navigators. Combines calibrated magnetometer bearings, barometric altitude trend charts, level calibration, and raw GNSS satellite lock diagnostics with zero ad trackers.",
+      "developer": "Meridian Instruments",
+      "minAndroid": "Android 8.1+",
+      "featured": false,
+      "releaseNotes": "Calibrated magnetic declination tables for 2026–2027 and added dark red night-vision instrument mode.",
+      "fileName": "compass-field-tools-v1.9.4.apk",
+      "fileSize": 815,
+      "sha256": "e9950475d72e9d599cd39c11d2699c73930b871a6e7da68b140f3633a174ab18",
+      "apkKey": "compass-field-tools-v1.9.4.apk",
+      "iconUrl": "/src/assets/images/app_icon_utility_1796733242650.jpg",
+      "downloads": 9640,
+      "createdAt": "2026-11-28T11:15:00.000Z",
+      "updatedAt": "2026-11-28T11:15:00.000Z",
+      "developerSlug": "meridian-instruments",
+      "versionHistory": [
+        {
+          "version": "1.9.4",
+          "releaseNotes": "Calibrated magnetic declination tables for 2026–2027 and added dark red night-vision instrument mode.",
+          "fileSize": 815,
+          "updatedAt": "2026-11-28T11:15:00.000Z"
+        }
+      ],
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "screenshotKeys": [
+        "compass-field-tools-preview-1.png",
+        "compass-field-tools-preview-2.png"
+      ],
+      "screenshots": [
+        "/api/apps/compass-field-tools/screenshots/compass-field-tools-preview-1.png",
+        "/api/apps/compass-field-tools/screenshots/compass-field-tools-preview-2.png"
+      ]
+    },
+    {
+      "id": "atlas-meridian-maps",
+      "slug": "atlas-meridian-maps",
+      "name": "Atlas Meridian Maps",
+      "packageName": "com.zerihun.atlas",
+      "version": "4.1.0",
+      "category": "Navigation",
+      "summary": "Offline vector topographic maps with turn-by-turn routing and GPX tracks.",
+      "description": "Download entire regional contour and road vector packs for completely offline navigation. Atlas Meridian Maps supports multi-waypoint GPX elevation profiles, shaded relief terrain layers, and battery-saving background tracking.",
+      "developer": "Zerihun Cartography",
+      "minAndroid": "Android 10+",
+      "featured": true,
+      "releaseNotes": "New high-contrast contour shading engine and 35% smaller regional offline vector map bundles.",
+      "fileName": "atlas-meridian-maps-v4.1.0.apk",
+      "fileSize": 806,
+      "sha256": "8e98cd9ee822587254ebad59ae496cbf9b981ad371f6bc4f4a401ebd3c455bbc",
+      "apkKey": "atlas-meridian-maps-v4.1.0.apk",
+      "iconUrl": "/src/assets/images/app_icon_atlas_1796733241314.jpg",
+      "downloads": 21510,
+      "createdAt": "2026-12-01T16:45:00.000Z",
+      "updatedAt": "2026-12-01T16:45:00.000Z",
+      "developerSlug": "zerihun-cartography",
+      "versionHistory": [
+        {
+          "version": "4.1.0",
+          "releaseNotes": "New high-contrast contour shading engine and 35% smaller regional offline vector map bundles.",
+          "fileSize": 806,
+          "updatedAt": "2026-12-01T16:45:00.000Z"
+        }
+      ],
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "screenshotKeys": [
+        "atlas-meridian-maps-preview-1.png",
+        "atlas-meridian-maps-preview-2.png"
+      ],
+      "screenshots": [
+        "/api/apps/atlas-meridian-maps/screenshots/atlas-meridian-maps-preview-1.png",
+        "/api/apps/atlas-meridian-maps/screenshots/atlas-meridian-maps-preview-2.png"
+      ]
+    },
+    {
+      "id": "aperture-raw-studio",
+      "slug": "aperture-raw-studio",
+      "name": "Aperture Raw Studio",
+      "packageName": "com.zerihun.aperture",
+      "version": "2.3.1",
+      "category": "Photography",
+      "summary": "Manual DNG RAW camera & film-grade color grading suite for Android.",
+      "description": "Take full manual command over shutter speed, ISO, focus peaking, and false-color exposure zebras. Capture uncompressed 12-bit DNG frames and apply calibrated LUT profiles directly on your handset.",
+      "developer": "Solstice Optics",
+      "minAndroid": "Android 11+",
+      "featured": false,
+      "releaseNotes": "Added Camera2 API telephoto lens switching and custom 3D LUT .cube file import.",
+      "fileName": "aperture-raw-studio-v2.3.1.apk",
+      "fileSize": 805,
+      "sha256": "90eb8530b364c3689711f7497c75fe5c3230654f43e7a588087d558ffdb6448e",
+      "apkKey": "aperture-raw-studio-v2.3.1.apk",
+      "iconUrl": "/src/assets/images/app_icon_studio_1796733243310.jpg",
+      "downloads": 11890,
+      "createdAt": "2026-12-05T08:20:00.000Z",
+      "updatedAt": "2026-12-05T08:20:00.000Z",
+      "developerSlug": "solstice-optics",
+      "versionHistory": [
+        {
+          "version": "2.3.1",
+          "releaseNotes": "Added Camera2 API telephoto lens switching and custom 3D LUT .cube file import.",
+          "fileSize": 805,
+          "updatedAt": "2026-12-05T08:20:00.000Z"
+        }
+      ],
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "screenshotKeys": [
+        "aperture-raw-studio-preview-1.png",
+        "aperture-raw-studio-preview-2.png"
+      ],
+      "screenshots": [
+        "/api/apps/aperture-raw-studio/screenshots/aperture-raw-studio-preview-1.png",
+        "/api/apps/aperture-raw-studio/screenshots/aperture-raw-studio-preview-2.png"
+      ]
+    }
+  ],
+  "reviews": [],
+  "reports": [],
+  "dailyDownloads": {
+    "2026-12-08": 1
+  }
+}

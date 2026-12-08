@@ -1,0 +1,17 @@
+name = "zerihun-apk-store-api"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Comma-separated Vercel & custom frontend origins allowed to send credentials
+ALLOWED_ORIGINS = "https://zerihun-apk-store.vercel.app"
+
+[[r2_buckets]]
+binding = "APK_BUCKET"
+bucket_name = "zerihun-apk-store"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zerihun-apk-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

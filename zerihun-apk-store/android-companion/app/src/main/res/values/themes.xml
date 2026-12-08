@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ZerihunApkStore" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/forest_canvas</item>
+        <item name="android:statusBarColor">@color/forest_canvas</item>
+        <item name="android:navigationBarColor">@color/forest_canvas</item>
+    </style>
+
+    <style name="Theme.ZerihunApkStore.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/forest_canvas</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.ZerihunApkStore</item>
+    </style>
+
+    <color name="forest_canvas">#06110C</color>
+</resources>
