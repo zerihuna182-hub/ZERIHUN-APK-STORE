@@ -1,0 +1,17 @@
+name = "zerihun-apk-store"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Cloudflare R2 Bucket Binding for APK binaries, icons, and metadata fallback
+[[r2_buckets]]
+binding = "APK_BUCKET"
+bucket_name = "zerihun-apk-store"
+
+# Optional Cloudflare D1 Database Binding for relational metadata & atomic download counters
+# Create via: npx wrangler d1 create zerihun-apk-db
+# Apply schema via: npx wrangler d1 execute zerihun-apk-db --remote --file=./schema.sql
+[[d1_databases]]
+binding = "DB"
+database_name = "zerihun-apk-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
